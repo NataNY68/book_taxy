@@ -1,0 +1,91 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+  color: #1f2933;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #facc15; /* yellow */
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #1f2933; /* dark text */
+}
+
+.nav-links a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+  color: #1f2933;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+.nav-links a.active {
+  color: #1e40af; /* blue for active link */
+}
+
+/* ===== PAGE CONTAINER ===== */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: white;
+  border-radius: 6px;
+}
+
+/* ===== HEADINGS ===== */
+h1 {
+  margin-bottom: 1rem;
+  color: #1e40af; /* blue accent */
+}
+
+/* ===== BOOKING FORM ===== */
+.booking-form {
+  display: grid;
+  gap: 1rem;
+  max-width: 400px;
+}
+
+.booking-form input {
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.booking-form button {
+  padding: 0.6rem;
+  background-color: #1e40af;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.booking-form button:hover {
+  background-color: #1e3a8a;
+}
+
+/* ===== MESSAGES ===== */
+.error {
+  color: #b91c1c;
+}
+
+.success {
+  color: #15803d;
+}
